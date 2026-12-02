@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Events within the field of mathematics
+title: Events Within the Field of Mathematics
 date: 2026-11-27
 author: Hadi
 tags:
